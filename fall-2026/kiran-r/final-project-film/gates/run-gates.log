@@ -1,0 +1,35 @@
+[run] GATE L — beat-mix lint
+[beat-lint] clean — beat mix OK (beat_sheet.json)
+[run] GATE SHAPE — finance chart-shape enforcement
+[gate-shape] skip — not a finance reel (beat_sheet.json)
+[run] GATE A — static pre-flight
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 0 clean · 1 warn · 0 error
+[run] gate A warning on B05_RepoContents (continuing)
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 0 clean · 1 warn · 0 error
+[run] gate A warning on B09_RiskJoin (continuing)
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+[run] GATE W — WCAG contrast + margins + text-overlap (independent second check)
+[gateW] B00_SilosToLayer clean
+[gateW] B01_McpPlugs clean
+[gateW] B02_CrossSiloQuestion clean
+[gateW] B03_Alternatives clean
+[gateW] B04_CheckerGate clean
+[gateW] B05_RepoContents clean
+[gateW] B06_FirstSixtySeconds clean
+[gateW] B07_SkillsMap clean
+[gateW] B08_InOutFirst clean
+[gateW] B09_RiskJoin clean
+[gateW] B10_HaveVsNew clean
+[gateW] B11_ExistsVsWill clean
+[run] GATE V — frame-level visual QC on the compiled reel
+[gate-v] frames=24 BLOCKER=0 MAJOR=0 → D:/NEU/SEM4/INFO7375/final-project-film\_qc\REPORT.md
+[run] done → /d/NEU/SEM4/INFO7375/final-project-film  (QC gates: on)
