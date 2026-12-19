@@ -17,7 +17,7 @@
 The roadmap (`docs/roadmap.md`) plans the next three questions LaborLens should answer, building on the research group's work:
 
 1. **What it takes to start a job:** BLS entry requirements (experience and training). A bug that hid them is fixed on a branch, not yet loaded.
-2. **Which tasks AI touches, and whether it automates or assists them:** task-level evidence using the phase tags from *A New Shape for Work* and the Anthropic Economic Index, giving a cited "how this job might change" pattern that tests *The Junior's Curve* idea one occupation at a time, never a forecast.
+2. **Which tasks AI touches, and whether it automates or assists them:** task-level evidence using the phase tags from *A New Shape for Work* and the Anthropic Economic Index, giving a cited "how this job might change" pattern that shows the task evidence for *The Junior's Curve* idea one occupation at a time, never a forecast.
 3. **How exposed each industry is:** BLS OEWS industry estimates, the measure *Treating AI as a Macro Shock* plans.
 
 It also watches *The Shape of the First Rung* for its entry-level indicator.
